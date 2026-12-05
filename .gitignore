@@ -1,0 +1,62 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.jks
+
+# Azure and Terraform
+.azure/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Generated datasets
+ml-service/data/*.csv
+ml-service/data/*.parquet
+
+# Trained ML models
+ml-service/models/*.joblib
+ml-service/models/*.pkl
+ml-service/models/*.onnx
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+
+# Test coverage
+.coverage
+htmlcov/
